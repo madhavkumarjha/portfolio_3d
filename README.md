@@ -4,7 +4,7 @@
 
 A stunning 3D developer portfolio built with React Three Fiber and Tailwind CSS. Originally inspired by [Bokoko33's Portfolio](https://bokoko33.me/), with major customizations for personal branding. This portfolio showcases projects, skills, and contact info in a visually engaging 3D environment.
 
-![Home page screenshot](public/social/screenshot.png?raw=true "Home page screenshot")
+![Home page screenshot](public/social/profile.png?raw=true "Home page screenshot")
 
 ---
 
